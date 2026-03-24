@@ -1,0 +1,6 @@
+void Update() {
+    if (Input.GetKeyDown(KeyCode.Escape)) {
+        // Lógica para fechar o jogo ou abrir menu
+        Application.Quit();
+    }
+}
