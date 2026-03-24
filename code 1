@@ -1,0 +1,12 @@
+void Update() {
+    if (Input.touchCount > 0) {
+        Touch toque = Input.GetTouch(0); // Pega o primeiro dedo
+
+        if (toque.phase == TouchPhase.Began) {
+            Debug.Log("Iniciou o toque em: " + toque.position);
+        }
+        else if (toque.phase == TouchPhase.Moved) {
+            Debug.Log("Deslizando o dedo: " + toque.deltaPosition);
+        }
+    }
+}
